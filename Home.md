@@ -1,0 +1,5 @@
+ARFS (Automated reference frame selection) was designed for use with adaptive optics scanning light ophthalmoscopes (AOSLO) as a pre-processing step for registration and averaging image sequences. This algorithm attempts to identify distinct spatial clusters of fixation within a sequence and output the least distorted frame from each cluster. The goal is to maximize coverage of the retina while minimizing distortions. A full description can be found [here](http://tvst.arvojournals.org/article.aspx?articleid=2616297).
+
+So far it has been validated for images of human photoreceptors using confocal AOSLO at 1° temporal, but it has been used with moderate success with split-detector and dark-field images of human, thirteen-lined ground squirrel (_Ictidomys tridecemlineatus_), and northern tree shrew (_Tupaia belangeri_) photoreceptors at multiple retinal locations.
+
+Progress is underway to increase speed, accuracy, and make the distortion measurement feature-independent.
